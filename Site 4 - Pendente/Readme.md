@@ -1,1 +1,4 @@
-- Usei IA só para inserir class/id no html e css para melhor codar 
+# Falta
+- Reponsivo
+- Animações js
+- Numero Curso pelo js
